@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.municipalidad.service_actividad.ServiceActividadApplicationTests
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 5.900 s -- in com.municipalidad.service_actividad.ServiceActividadApplicationTests

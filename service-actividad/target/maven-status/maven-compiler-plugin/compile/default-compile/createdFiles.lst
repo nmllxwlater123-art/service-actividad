@@ -1,0 +1,15 @@
+com\municipalidad\service_actividad\config\JwtAuthenticationFilter.class
+com\municipalidad\service_actividad\client\dto\TrabajadorResponse.class
+com\municipalidad\service_actividad\client\dto\UsuarioResponse.class
+com\municipalidad\service_actividad\client\TrabajadorClient.class
+com\municipalidad\service_actividad\model\Actividad.class
+com\municipalidad\service_actividad\config\JwtTokenUtil.class
+com\municipalidad\service_actividad\service\ActividadService.class
+com\municipalidad\service_actividad\client\dto\ApiResponse.class
+com\municipalidad\service_actividad\client\UsuarioClient.class
+com\municipalidad\service_actividad\controller\ActividadController.class
+com\municipalidad\service_actividad\ServiceActividadApplication.class
+com\municipalidad\service_actividad\service\GlobalExceptionHandler.class
+com\municipalidad\service_actividad\config\SecurityConfig.class
+com\municipalidad\service_actividad\config\FeignClientInterceptor.class
+com\municipalidad\service_actividad\repository\ActividadRepository.class
